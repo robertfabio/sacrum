@@ -1,0 +1,26 @@
+.obra__wall{--deep:color-mix(in srgb,var(--avg) 26%,#0d0c0b);--mid:color-mix(in srgb,var(--avg) 42%,#121110);background:radial-gradient(120% 80% at 50% 40%,var(--mid) 0%,var(--deep) 80%);padding:34px clamp(20px,5vw,40px) 40px;display:grid;justify-items:center;gap:26px}
+.obra__wall img{width:auto;max-width:100%;max-height:78vh;box-shadow:0 1px 0 rgba(0,0,0,.3),0 16px 30px -12px rgba(0,0,0,.55),0 44px 80px -34px rgba(0,0,0,.5)}
+.plaque{background:#f4f1e8;color:#1d2421;border-radius:2px;padding:16px 22px 18px;width:min(100%,380px);box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
+.plaque h1{font-size:25px;line-height:1.15}
+.plaque p{margin:4px 0 0;font-style:italic;font-size:16px;color:#3b433f}
+.plaque small{display:block;margin-top:10px;padding-top:10px;border-top:1px solid rgba(29,36,33,.14);font-size:13px;line-height:1.45;color:#5a625d;font-style:normal}
+.obra{max-width:720px;margin:0 auto;padding:40px clamp(20px,5vw,40px) 70px}
+.obra h2{font-size:27px;margin:44px 0 12px}
+.obra p{margin:0 0 1em;text-wrap:pretty}
+.obra .src{font-size:13.5px;color:var(--ink2)}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+.facts dt{color:var(--ink2);font-size:14.5px}.facts dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips a{padding:7px 15px;border:1px solid var(--line);border-radius:999px;font-size:14.5px;text-decoration:none}
+.app{margin-top:48px;padding:26px;border-radius:6px;background:var(--deep);color:#f3eedf;display:grid;gap:16px}
+.app strong{font-family:'Caslon Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1.1}
+.app p{margin:0;color:rgba(243,238,223,.8)}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.lista li{padding:12px 0;border-bottom:1px solid var(--line)}
+.lista a{font-family:'Caslon Display',Georgia,serif;font-size:21px;text-decoration:none}
+.lista span{display:block;font-size:14px;color:var(--ink2)}
+.cols{columns:2;column-gap:28px;list-style:none;margin:0;padding:0}.cols li{break-inside:avoid;padding:5px 0}
+.kicker{color:var(--ink2);margin:0 0 6px;font-size:15px}
+.doc h1{margin-bottom:10px}
+@media(max-width:560px){.cols{columns:1}}
