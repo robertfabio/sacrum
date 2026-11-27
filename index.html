@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sacrum</title>
+<link rel="icon" href="assets/icon-192.png">
+<script>
+  var langs = ["pt","en","es","it","fr","de","pl"]
+  var pick = 'en'
+  var list = navigator.languages || [navigator.language || 'en']
+  for (var i = 0; i < list.length; i++) { var b = list[i].slice(0, 2).toLowerCase(); if (langs.indexOf(b) >= 0) { pick = b; break } }
+  location.replace(pick + '/' + location.search)
+</script>
+<style>body{font-family:Georgia,serif;background:#1d3027;color:#f3eedf;display:grid;place-items:center;min-height:100vh;margin:0}a{color:inherit;margin:0 8px}</style>
+</head>
+<body><p><a href="pt/">Português</a><a href="en/">English</a><a href="es/">Español</a><a href="it/">Italiano</a><a href="fr/">Français</a><a href="de/">Deutsch</a><a href="pl/">Polski</a></p></body>
+</html>
